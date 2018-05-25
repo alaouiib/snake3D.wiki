@@ -17,7 +17,7 @@
 
 *the fluidity of the following camera in 3D mode.
 
-## how to run the game
+### how to run the game
 
 * if you are using linux, you have to install openGL and(not sure) glut library, download or clone the project in a folder, open a terminal in the same path of the project folder, _run the command **make**_. 
 * if you are using Windows,you have to install openGL and(not sure) glut library, include the windows library to snake3d.c file using  **#include<windows.h>**.
