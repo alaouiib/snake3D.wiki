@@ -1,11 +1,11 @@
 Welcome to the snake3D wiki!
 
-***
-* this game was made in as a part of a project in the university Jean Monnet of Saint-Etienne.
+
+* this game was made as a part of a project in the university Jean Monnet of Saint-Etienne.
 * it is made in c and just c, no c++ classes,no objects.
 * it is made with OpenGL and glut library.
 
-***
+
 ## the latest version contains:
 
 * browsing mode where you can have a free view of the "univers"/plan.
