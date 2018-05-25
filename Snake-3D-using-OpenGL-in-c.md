@@ -20,7 +20,7 @@
 ### how to run the game
 
 * if you are using linux, you have to install openGL and(not sure) glut library, download or clone the project in a folder, open a terminal in the same path of the project folder, _run the command **make**_. 
-* if you are using Windows,you have to install openGL and(not sure) glut library, include the windows library to snake3d.c file using  **#include<windows.h>**.
+* if you are using Windows,you have to install openGL and(not sure) glut library, include the windows library to variable.h file using  **#include<windows.h>**.
 
 ### how to play
 
