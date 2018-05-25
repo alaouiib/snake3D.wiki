@@ -26,4 +26,5 @@
 
 1. choose your mode from the entry menu.
 2. use **A** and **S** buttons to move the snake.
-3. use **UP DOWN RIGHT LEFT**  buttons to navigate in the univers after choosing the navigation mode .
+3. use **UP DOWN RIGHT LEFT**  buttons to navigate in the univers after choosing the navigation mode.
+4. you can switch between the 2 modes during the game.
